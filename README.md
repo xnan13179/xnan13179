@@ -10,9 +10,9 @@
   <a href="#荣誉与证书">荣誉与证书</a>
 </p>
 
----
+<img src="./assets/accent.svg" width="100%" height="6" alt="" />
 
-## 关于我
+## <img src="./assets/section-01.svg" width="24" height="24" alt="" /> 关于我
 
 你好，我是 **娄浩楠**，也可以叫我 **xnan**。
 
@@ -20,15 +20,13 @@
 
 这里用来整理项目、学习笔记和开发过程中遇到的问题。
 
-<br />
-
-## 技术栈
+## <img src="./assets/section-02.svg" width="24" height="24" alt="" /> 技术栈
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><img src="./assets/icon-system.svg" width="20" height="20" alt="" /> C++ 与系统基础</h3>
-<p><code>C / C++</code> <code>STL</code> <code>C++11</code> <code>Linux</code></p>
+<b><img src="./assets/icon-system.svg" width="20" height="20" alt="" /> C++ 与系统基础</b><br />
+<code>C / C++</code> <code>STL</code> <code>C++11</code> <code>Linux</code>
 <ul>
 <li><b>语言基础：</b>指针与内存管理、面向对象、智能指针。</li>
 <li><b>数据结构：</b>数组、链表、栈、队列、二叉树及常用 STL 容器。</li>
@@ -36,8 +34,8 @@
 </ul>
 </td>
 <td width="50%" valign="top">
-<h3><img src="./assets/icon-network.svg" width="20" height="20" alt="" /> 网络与服务端</h3>
-<p><code>TCP / UDP</code> <code>HTTP</code> <code>epoll</code> <code>Reactor</code></p>
+<b><img src="./assets/icon-network.svg" width="20" height="20" alt="" /> 网络与服务端</b><br />
+<code>TCP / UDP</code> <code>HTTP</code> <code>epoll</code> <code>Reactor</code>
 <ul>
 <li><b>网络基础：</b>连接建立与关闭、流量控制、拥塞控制。</li>
 <li><b>事件驱动：</b>I/O 多路复用、事件循环、连接与会话管理。</li>
@@ -47,8 +45,8 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><img src="./assets/icon-media.svg" width="20" height="20" alt="" /> 音视频与客户端</h3>
-<p><code>FFmpeg</code> <code>Qt</code> <code>OpenGL</code> <code>RTMP / RTSP</code></p>
+<b><img src="./assets/icon-media.svg" width="20" height="20" alt="" /> 音视频与客户端</b><br />
+<code>FFmpeg</code> <code>Qt</code> <code>OpenGL</code> <code>RTMP / RTSP</code>
 <ul>
 <li><b>媒体处理：</b>H.264 / H.265、AAC、解复用、编解码与重采样。</li>
 <li><b>播放渲染：</b>像素格式转换、OpenGL 绘制、音视频同步。</li>
@@ -56,8 +54,8 @@
 </ul>
 </td>
 <td width="50%" valign="top">
-<h3><img src="./assets/icon-robot.svg" width="20" height="20" alt="" /> 机器人与视觉</h3>
-<p><code>ROS 2</code> <code>OpenCV</code> <code>TF2</code> <code>Gazebo</code></p>
+<b><img src="./assets/icon-robot.svg" width="20" height="20" alt="" /> 机器人与视觉</b><br />
+<code>ROS 2</code> <code>OpenCV</code> <code>TF2</code> <code>Gazebo</code>
 <ul>
 <li><b>节点通信：</b>rclcpp、Topic / Service、DDS 与 QoS。</li>
 <li><b>底盘与定位：</b>运控节点、串口 / CAN、里程计与坐标变换。</li>
@@ -70,9 +68,7 @@
 **开发工具** &nbsp; `Git` · `CMake` · `GDB` · `Vim`<br />
 **辅助工具** &nbsp; `Codex` · `Claude Code`
 
-<br />
-
-## 项目实践
+## <img src="./assets/section-03.svg" width="24" height="24" alt="" /> 项目实践
 
 ### 多路流媒体服务平台
 
@@ -114,9 +110,7 @@
 
 </details>
 
-<br />
-
-## 实习经历
+## <img src="./assets/section-04.svg" width="24" height="24" alt="" /> 实习经历
 
 ### 快手 · 快影
 
@@ -142,18 +136,14 @@
 | **通信与定位** | 串口 / CAN 协议解析、CRC 校验、粘包与断帧处理；轮式里程计、IMU 与 TF2 联调。 |
 | **视觉与仿真** | OpenCV 图像预处理、YOLO 推理接入及检测结果坐标投影；视觉与底盘状态联动、URDF / Gazebo 验证。 |
 
-<br />
-
-## 教育经历
+## <img src="./assets/section-05.svg" width="24" height="24" alt="" /> 教育经历
 
 | 学校 | 专业与学位 | 时间 |
 | :--- | :--- | :--- |
 | **广州大学** | 计算机技术 · 硕士在读 | 2025.09 — 2028.06（预计） |
 | **上海第二工业大学** | 计算机科学与技术 · 本科 | 2021.09 — 2025.06 |
 
-<br />
-
-## 荣誉与证书
+## <img src="./assets/section-06.svg" width="24" height="24" alt="" /> 荣誉与证书
 
 | 类别 | 内容 |
 | :--- | :--- |
@@ -161,10 +151,6 @@
 | **竞赛** | 第四 / 五届全国高校计算机能力挑战赛一等奖；蓝桥杯上海赛区二等奖 |
 | **荣誉与证书** | 上海市优秀毕业生、优秀学生、软件设计师（中级） |
 | **英语** | CET-4：568 · CET-6：534 |
-
-<br />
-
----
 
 <p align="center">
   <a href="https://github.com/xnan13179?tab=repositories">项目仓库</a>
