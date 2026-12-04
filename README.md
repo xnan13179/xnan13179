@@ -1,18 +1,17 @@
-<h1 align="center">xnan · 娄浩楠</h1>
-<p align="center">广州大学 · 计算机技术硕士在读</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/neon-header-mobile.svg" />
+  <img src="./assets/neon-header.svg" width="100%" alt="xnan · 娄浩楠，广州大学计算机技术硕士在读" />
+</picture>
 
-<p align="center">
-  <a href="#-关于我">关于我</a> &nbsp;·&nbsp;
-  <a href="#-技术栈">技术栈</a> &nbsp;·&nbsp;
-  <a href="#-项目实践">项目实践</a> &nbsp;·&nbsp;
-  <a href="#-实习经历">实习经历</a> &nbsp;·&nbsp;
-  <a href="#-教育经历">教育经历</a> &nbsp;·&nbsp;
-  <a href="#-荣誉与证书">荣誉与证书</a>
-</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/neon-stack-mobile.svg" />
+  <img src="./assets/neon-stack.svg" width="100%" alt="技术栈：C++ 与系统、网络与服务端、音视频与客户端、机器人与视觉" />
+</picture>
 
-<img src="./assets/accent.svg" width="100%" height="6" alt="" />
+<details>
+<summary><b>展开查看：个人介绍、技术栈与开发工具</b></summary>
 
-## <img src="./assets/section-01.svg" width="24" height="24" alt="" /> 关于我
+### 关于我
 
 你好，我是 **娄浩楠**，也可以叫我 **xnan**。
 
@@ -20,7 +19,7 @@
 
 这里用来整理项目、学习笔记和开发过程中遇到的问题。
 
-## <img src="./assets/section-02.svg" width="24" height="24" alt="" /> 技术栈
+### 技术与工具
 
 <table>
 <tr>
@@ -68,7 +67,15 @@
 **开发工具** &nbsp; `Git` · `CMake` · `GDB` · `Vim`<br />
 **辅助工具** &nbsp; `Codex` · `Claude Code`
 
-## <img src="./assets/section-03.svg" width="24" height="24" alt="" /> 项目实践
+</details>
+
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/neon-project-mobile.svg" />
+  <img src="./assets/neon-project.svg" width="100%" alt="项目实践：多路流媒体服务平台。媒体接入、FFmpeg 处理、RTMP 分发、Qt 与 OpenGL 播放，结合视觉检测、录像回放与链路治理" />
+</picture>
+
+<details>
+<summary><b>展开查看：项目功能、核心实现与工程细节</b></summary>
 
 ### 多路流媒体服务平台
 
@@ -82,13 +89,6 @@
 | :--- | :--- | :--- |
 | 多路视频接入与预览<br />共享播放会话与多画面布局 | 异步推理与检测结果处理<br />减少推理对媒体链路的阻塞 | 分段录像与关键帧索引<br />时间轴定位、跨片段播放 |
 
-#### 处理链路
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/streaming-dark.svg" />
-  <img src="./assets/streaming-light.svg" width="100%" alt="媒体接入、FFmpeg 处理、RTMP 分发、Qt 与 OpenGL 播放；旁路连接视觉检测及录像回放。" />
-</picture>
-
 #### 核心实现
 
 | 模块 | 实现内容 |
@@ -101,8 +101,8 @@
 | **录像与回放** | 编码包分段写入 fMP4，维护片段元数据与关键帧索引；结合 HTTP Range / sendfile 实现按需点播。 |
 | **链路稳定性** | 设置超时中断、退避重连与有界队列；限制待发送数据量和排队时长，结合过期帧丢弃与慢连接隔离控制积压。 |
 
-<details>
-<summary><b>更多实现细节：参数调整、回放定位与任务恢复</b></summary>
+
+#### 更多实现细节
 
 - **运行时参数调整**：通过 HTTP 与本地套接字下发分辨率、码率、帧率，利用版本号确认参数生效。
 - **回放定位**：记录关键帧时间与文件偏移，支持时间轴拖动、跨片段连续播放、暂停及倍速播放。
@@ -110,7 +110,13 @@
 
 </details>
 
-## <img src="./assets/section-04.svg" width="24" height="24" alt="" /> 实习经历
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/neon-experience-mobile.svg" />
+  <img src="./assets/neon-experience.svg" width="100%" alt="实习经历：快手快影客户端开发实习生，2026.07 至 2026.10；广州银犀科技中间件开发实习生，2025.12 至 2026.04" />
+</picture>
+
+<details>
+<summary><b>展开查看：实习工作与参与模块</b></summary>
 
 ### 快手 · 快影
 
@@ -136,14 +142,24 @@
 | **通信与定位** | 串口 / CAN 协议解析、CRC 校验、粘包与断帧处理；轮式里程计、IMU 与 TF2 联调。 |
 | **视觉与仿真** | OpenCV 图像预处理、YOLO 推理接入及检测结果坐标投影；视觉与底盘状态联动、URDF / Gazebo 验证。 |
 
-## <img src="./assets/section-05.svg" width="24" height="24" alt="" /> 教育经历
+</details>
+
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/neon-background-mobile.svg" />
+  <img src="./assets/neon-background.svg" width="100%" alt="教育与荣誉：广州大学硕士在读、上海第二工业大学本科；国家奖学金、上海市优秀毕业生及计算机竞赛奖项" />
+</picture>
+
+<details>
+<summary><b>展开查看：教育经历、荣誉与证书</b></summary>
+
+### 教育经历
 
 | 学校 | 专业与学位 | 时间 |
 | :--- | :--- | :--- |
 | **广州大学** | 计算机技术 · 硕士在读 | 2025.09 — 2028.06（预计） |
 | **上海第二工业大学** | 计算机科学与技术 · 本科 | 2021.09 — 2025.06 |
 
-## <img src="./assets/section-06.svg" width="24" height="24" alt="" /> 荣誉与证书
+### 荣誉与证书
 
 | 类别 | 内容 |
 | :--- | :--- |
@@ -152,8 +168,8 @@
 | **荣誉与证书** | 上海市优秀毕业生、优秀学生、软件设计师（中级） |
 | **英语** | CET-4：568 · CET-6：534 |
 
+</details>
+
 <p align="center">
-  <a href="https://github.com/xnan13179?tab=repositories">项目仓库</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/xnan13179?tab=stars">我的收藏</a>
+  <a href="https://github.com/xnan13179?tab=repositories">Repositories ↗</a> &nbsp;·&nbsp; <a href="https://github.com/xnan13179?tab=stars">Stars ↗</a>
 </p>
