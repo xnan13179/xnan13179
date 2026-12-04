@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">xnan · 娄浩楠</title>
+  <desc id="desc">简洁的深蓝色姓名横幅。</desc>
+  <rect x=".5" y=".5" width="1199" height="219" rx="16" fill="#101a29" stroke="#253348"/>
+  <rect x="54" y="57" width="34" height="3" rx="1.5" fill="#7da9d0"/>
+  <text x="52" y="122" fill="#edf3fa" font-size="53" font-weight="650" letter-spacing="-1" font-family="'Segoe UI',Arial,sans-serif">xnan</text>
+  <text x="55" y="162" fill="#9aacbf" font-size="18" letter-spacing="1" font-family="'Segoe UI','Microsoft YaHei',Arial,sans-serif">娄浩楠 / HAONAN LOU</text>
+</svg>
