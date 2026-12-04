@@ -2,12 +2,12 @@
 <p align="center">广州大学 · 计算机技术硕士在读</p>
 
 <p align="center">
-  <a href="#关于我">关于我</a> &nbsp;·&nbsp;
-  <a href="#技术栈">技术栈</a> &nbsp;·&nbsp;
-  <a href="#项目实践">项目实践</a> &nbsp;·&nbsp;
-  <a href="#实习经历">实习经历</a> &nbsp;·&nbsp;
-  <a href="#教育经历">教育经历</a> &nbsp;·&nbsp;
-  <a href="#荣誉与证书">荣誉与证书</a>
+  <a href="#-关于我">关于我</a> &nbsp;·&nbsp;
+  <a href="#-技术栈">技术栈</a> &nbsp;·&nbsp;
+  <a href="#-项目实践">项目实践</a> &nbsp;·&nbsp;
+  <a href="#-实习经历">实习经历</a> &nbsp;·&nbsp;
+  <a href="#-教育经历">教育经历</a> &nbsp;·&nbsp;
+  <a href="#-荣誉与证书">荣誉与证书</a>
 </p>
 
 <img src="./assets/accent.svg" width="100%" height="6" alt="" />
